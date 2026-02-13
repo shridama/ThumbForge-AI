@@ -1,0 +1,21 @@
+# Program to demonstrate fundamental data types in Python
+
+# Integer
+a = 10
+print("Integer value:", a, "Type:", type(a))
+
+# Float
+b = 3.14
+print("Float value:", b, "Type:", type(b))
+
+# Complex
+c = 2 + 3j
+print("Complex value:", c, "Type:", type(c))
+
+# Boolean
+d = True
+print("Boolean value:", d, "Type:", type(d))
+
+# String
+e = "Hello Python"
+print("String value:", e, "Type:", type(e))
