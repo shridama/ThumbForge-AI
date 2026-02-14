@@ -11,5 +11,9 @@ const protect = async (req: Request, res: Response, next: NextFunction) => {
 };
 //akshat aren akshat aren akshat aren
 //adhlwaf
+const fun=(a,b){
+    return a+b;
+}
+fun(1,2);
 
 export default protect;
